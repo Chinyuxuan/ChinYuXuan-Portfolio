@@ -1,6 +1,6 @@
 # Chin Yu Xuan | Computer Science Portfolio
 
-📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/Chinyuxuan) | [GitHub](https://github.com/Chinyuxuan) | yuxuan9008@gmail.com
+📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/Chinyuxuan) | yuxuan9008@gmail.com | 60183259008
 
 ---
 
