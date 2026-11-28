@@ -10,7 +10,7 @@
 ### 1. TriModalGait – Gait-Based Frailty & Fall Risk Assessment (Degree FYP)
 * Architected a non-invasive computer vision and multimodal ML framework using **AlphaPose** and dual-view RGB videos to extract kinematic, signal statistics, and Topological Data Analysis (Giotto-TDA) gait features.
 * Achieved **81.0%** and **74.3%** accuracy in frailty and fall risk prediction via late-fusion strategies, outperforming LSTM and state-of-the-art GCN baselines under strict subject-level validation.
-* **[View Project Repository 🔗](https://github.com/Chinyuxuan)** *(Update with specific repo link)*
+* **[View Project Repository 🔗](https://github.com/Chinyuxuan/TriModalGait)**
 
 ### 2. Cuppa Joy – Café Ordering System (Diploma FYP)
 * Architected a comprehensive multi-user coffee ordering platform featuring distinct interfaces for customers, administrators, and delivery riders.
