@@ -4,8 +4,7 @@
 
 ---
 
-## Featured Projects (Final Year Projects)
-*Highlighted on my resume.*
+## Final Year Projects
 
 ### 1. TriModalGait – Gait-Based Frailty & Fall Risk Assessment (Degree FYP)
 * Architected a non-invasive computer vision and multimodal ML framework using **AlphaPose** and dual-view RGB videos to extract kinematic, signal statistics, and Topological Data Analysis (Giotto-TDA) gait features.
